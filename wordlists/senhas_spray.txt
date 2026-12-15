@@ -1,0 +1,5 @@
+# Lista curta proposital para spraying (poucas senhas, muitos usuários)
+password
+123456
+Welcome1
+Mudar@123
